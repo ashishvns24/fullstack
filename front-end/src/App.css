@@ -1,0 +1,302 @@
+.App {
+  text-align: center;
+}
+
+.nav-ul {
+  list-style: none;
+  margin: 0;
+  padding: 5px;
+  display: flex;           /* horizontal layout */
+  align-items: center;
+  justify-content: flex-start;
+  background-color: skyblue;
+}
+
+.nav li {
+  margin: 0 15px;
+  padding: 5px;
+}
+.nav-ul a{
+  padding: 5px;
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+
+}
+
+.nav-ul a:hover {
+  color: #150e03;  /* highlight color */
+}
+
+.footer{
+      position: absolute;
+    bottom: 0;
+    text-align: center;
+    width: 100% !important;
+    background-color: skyblue;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+.signup-container, .product {
+  margin-left: 30%;
+  margin-top: 15px;
+  background-color: #fff;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.signup-form h2 {
+  margin-bottom: 24px;
+  color: #333;
+}
+
+.form-group {
+  margin-bottom: 16px;
+  text-align: left;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: #555;
+  font-weight: bold;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  box-sizing: border-box; /* Ensures padding doesn't affect total width */
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+  background-color: #0056b3;
+}
+
+.login-container {
+  margin-left: 30%;
+  margin-top: 100px;
+  background-color: #fff;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.login-form h2 {
+  margin-bottom: 24px;
+  color: #333;
+}
+
+.login-form-group {
+  margin-bottom: 16px;
+  text-align: left;
+}
+
+.login-form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: #555;
+  font-weight: bold;
+}
+
+.login-form-group input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  box-sizing: border-box; /* Ensures padding doesn't affect total width */
+}
+
+.login-submit-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.login-submit-btn:hover {
+  background-color: #0056b3;
+}
+
+.nav-right {
+  text-align: left;
+}
+.logo {
+width: 40px;
+float: right;
+border-radius: 50%;
+margin-top: 3px;
+margin-left: 20px;
+}
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+.product {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f0f2f5; /* A light background color for the page */
+  font-family: Arial, sans-serif;
+}
+
+form {
+  width: 90%;
+  max-width: 500px;
+  padding: 30px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15); /* A more pronounced shadow */
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 15px; /* Adds space between form elements */
+}
+
+form div {
+  /* No need for margin-bottom here due to the gap property on the form */
+}
+
+form label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #333;
+}
+
+form input,
+form select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  box-sizing: border-box;
+  font-size: 16px;
+}
+
+form button {
+  width: 100%;
+  padding: 12px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+form button:hover {
+  background-color: #0056b3;
+}
+.invalid-input{
+  color: red;
+  margin-top: -20px;
+  display: block;
+  margin-left: 20px;
+}
+.product-list {
+    display: flex; 
+    flex-direction: column;
+    align-items: center;
+    width: 90%;
+    max-width: 1000px; 
+    margin: 20px auto;
+    padding: 20px;
+}
+.product-list ul {
+    display: grid;
+    grid-template-columns: 0.5fr 2fr 1fr 1.5fr 1.5fr 1fr 1fr;
+    gap: 10px;
+    list-style: none;
+    padding: 10px 0;
+    margin: 5px 0;
+    width: 100%;
+    
+    border-bottom: 1px solid #ddd;
+    background-color: #f9f9f9;
+    border-radius: 4px;
+}
+.product-header {
+    font-weight: bold;
+    background-color: #333; /* Darker header background */
+    color: white;
+    border-radius: 4px 4px 0 0;
+    margin-bottom: 0;
+    padding: 15px 0;
+}
+.product-list ul li {
+    text-align: center; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    margin: 0;
+}
+.product-list ul li:first-child {
+    font-weight: bold;
+    color: #007bff; /* Highlight the index number */
+}
+/* .product-list ul li{
+  display: inline;
+  border: 2px solid skyblue;
+  padding: 10px;
+  width: 200px;
+} */
+/* .product-list ul{
+  margin: 0;
+} */
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
